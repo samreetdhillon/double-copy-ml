@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+sympy             # For symbolic BCJ/KLT manipulations
+torch             # Or tensorflow, depending on preference
+torchvision
+matplotlib
+seaborn
+scikit-learn
+tqdm              # Progress bars for data generation
+h5py              # Efficient storage for large kinematic datasets
